@@ -1,0 +1,6 @@
+{
+  "name": "ALTIUS - Fake Identity & Document Screening",
+  "description": "AI-based fake identity and document screening platform featuring Error Level Analysis (ELA), MRZ verification, DigiLocker cross-check, biometric face comparison, and scam network radar.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
